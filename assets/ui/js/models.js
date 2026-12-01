@@ -9,7 +9,6 @@ document.getElementById('scrim').onclick = closeDrawer;
 /* ===== model switcher ===== */
 /* AUTO-MODELS-START */
 var MODELS = [
-  {id:'opencode/beam-free',  nm:'Beam',  ds:'Katalog Resmi Relay', tag:'GRATIS'},
   {id:'opencode/deepseek-v4.1-flash-free',  nm:'Deepseek V4.1 Flash',  ds:'Katalog Resmi Relay', tag:'GRATIS'},
   {id:'opencode/flint-40b-free',  nm:'Flint 40b',  ds:'Katalog Resmi Relay', tag:'GRATIS'},
   {id:'opencode/hy4-flash-free',  nm:'Hy4 Flash',  ds:'Katalog Resmi Relay', tag:'GRATIS'},

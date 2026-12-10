@@ -10,7 +10,7 @@ document.getElementById('scrim').onclick = closeDrawer;
 /* AUTO-MODELS-START */
 var MODELS = [
   {id:'opencode/deepseek-v4.1-flash-free',  nm:'Deepseek V4.1 Flash',  ds:'Katalog Resmi Relay', tag:'GRATIS'},
-  {id:'opencode/flint-40b-free',  nm:'Flint 40b',  ds:'Katalog Resmi Relay', tag:'GRATIS'},
+  {id:'opencode/flint-v1.1-free',  nm:'Flint V1.1',  ds:'Katalog Resmi Relay', tag:'GRATIS'},
   {id:'opencode/hy4-flash-free',  nm:'Hy4 Flash',  ds:'Katalog Resmi Relay', tag:'GRATIS'},
   {id:'opencode/iceman-free',  nm:'Iceman',  ds:'Katalog Resmi Relay', tag:'GRATIS'},
   {id:'opencode/jev-1.13-free',  nm:'Jev 1.13',  ds:'Katalog Resmi Relay', tag:'GRATIS'},
